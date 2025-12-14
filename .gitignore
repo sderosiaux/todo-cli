@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Bun lockfile (optional - some prefer to commit this)
+# bun.lockb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test artifacts
+coverage/
+
+# Local data (don't commit personal todos)
+.todos.json
+
+# Temporary files
+*.tmp
+*.temp
